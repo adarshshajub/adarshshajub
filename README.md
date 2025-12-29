@@ -1,5 +1,12 @@
 # 💫 About Me:
-I'm a Support Engineer with 4+ years of experience in the financial technology sector, where I specialize in resolving complex technical challenges and enhancing system reliability. <br>
+I'm a Support Engineer with 4+ years of experience in financial technology, specializing in resolving complex technical issues, automating workflows, and enhancing system reliability. Proficient in Java, Python, Django, ServiceNow, Oracle SQL, and Unix, with hands-on expertise in enterprise tools including Splunk, Autosys, Jira, and Power Automate.
+
+Transitioning into full-stack development while building AI-driven solutions for intelligent ticket management and exploring cloud technologies. Passionate about bridging the gap between operations and development, I thrive in Agile environments where I can drive operational efficiency, accelerate issue resolution, and deliver measurable value to stakeholders.
+
+Always learning, always building—focused on creating solutions that solve real-world problems at the intersection of technology and business growth.
+
+
+<br>
 
 
 ## 🌐 Socials:
