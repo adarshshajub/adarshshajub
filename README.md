@@ -3,7 +3,7 @@ I'm a Support Engineer with 4+ years of experience in financial technology, spec
 
 Transitioning into full-stack development while building AI-driven solutions for intelligent ticket management and exploring cloud technologies. Passionate about bridging the gap between operations and development, I thrive in Agile environments where I can drive operational efficiency, accelerate issue resolution, and deliver measurable value to stakeholders.
 
-Always learning, always building—focused on creating solutions that solve real-world problems at the intersection of technology and business growth.
+Always learning, always building focused on creating solutions that solve real-world problems at the intersection of technology and business growth.
 
 
 <br>
